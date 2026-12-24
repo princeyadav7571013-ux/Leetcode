@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/princeyadav7571013-ux/Leetcode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/princeyadav7571013-ux/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/princeyadav7571013-ux/Leetcode/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/princeyadav7571013-ux/Leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/princeyadav7571013-ux/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/princeyadav7571013-ux/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/princeyadav7571013-ux/Leetcode/tree/master/0486-predict-the-winner) |
@@ -718,4 +719,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/princeyadav7571013-ux/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/princeyadav7571013-ux/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
